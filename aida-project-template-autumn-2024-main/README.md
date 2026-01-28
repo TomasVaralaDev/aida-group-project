@@ -5,14 +5,6 @@ This is a project template for the AI/DA project.
 Huom! _Tarvittaessa voitte myös kirjoittaa myös kaiken dokumentaation suomeksi säilyttäen tämän templaten pohjana, 
 jos osallistutte suomenkieliseen toteutukseen ja kaikki jäsenet ovat suomenkielisiä._.
 
-## Ryhmä 3
-
-## Project Members and Topic
-
-- Nurmiranta Anton
-- Varala Tomas
-- Koskinen Henri
-
 Write a short description about the topic you have chosen for your project group.
 
 Autot on kivoja joten valittiin tämä aihe
